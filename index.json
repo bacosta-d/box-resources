@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-12-11",
+  "categories": [
+    {
+      "id": "ai",
+      "title": "AI 模型服务",
+      "entries": []
+    },
+    {
+      "id": "fmhy",
+      "title": "FMHY 华语",
+      "entries": []
+    },
+    {
+      "id": "video",
+      "title": "影视",
+      "entries": []
+    },
+    {
+      "id": "books",
+      "title": "图书",
+      "entries": []
+    },
+    {
+      "id": "cloud",
+      "title": "网盘",
+      "entries": []
+    },
+    {
+      "id": "tools",
+      "title": "工具",
+      "entries": []
+    }
+  ]
+}
